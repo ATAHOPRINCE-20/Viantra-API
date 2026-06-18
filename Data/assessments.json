@@ -1,0 +1,1892 @@
+[
+    {
+        "id": "702dabef-9c30-4436-8b9c-1ac7704199af",
+        "user_id": "0757136062",
+        "timestamp": "2026-06-15T14:03:17.898840",
+        "answers": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0
+        },
+        "score": 21,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "f28db548-e8ab-4dc9-bc83-0402a1aeec57",
+        "user_id": "0757136062",
+        "timestamp": "2026-06-15T14:05:56.294421",
+        "answers": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0
+        },
+        "score": 21,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "70eee775-fcec-47c3-a9a9-918e65dd4833",
+        "user_id": "123",
+        "timestamp": "2026-06-15T15:03:47.497740",
+        "answers": {
+            "1": 0,
+            "2": 3,
+            "3": 0,
+            "4": 2,
+            "5": 1,
+            "6": 0,
+            "7": null,
+            "8": null,
+            "9": 2,
+            "10": 0
+        },
+        "score": 0,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "e67871e8-ca00-4314-82b4-dcf45afdf8d9",
+        "user_id": "123",
+        "timestamp": "2026-06-15T15:04:05.132258",
+        "answers": {
+            "1": 0,
+            "2": 3,
+            "3": 0,
+            "4": 2,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": 2,
+            "9": 2,
+            "10": 0
+        },
+        "score": 0,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "5e35cde7-8d97-4a63-b3ba-6e4d0508d0fd",
+        "user_id": "ataho12",
+        "timestamp": "2026-06-15T15:08:38.098119",
+        "answers": {
+            "1": 0,
+            "2": 1,
+            "3": 3,
+            "4": 1,
+            "5": 3,
+            "6": 2,
+            "7": 3,
+            "8": 3,
+            "9": 2,
+            "10": 1
+        },
+        "score": 0,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "1ad164b9-9561-4b4f-8b27-9d4230fcff33",
+        "user_id": "11112",
+        "timestamp": "2026-06-15T15:10:30.951695",
+        "answers": {
+            "1": 3,
+            "2": 1,
+            "3": null,
+            "4": 0,
+            "5": null,
+            "6": 0,
+            "7": null,
+            "8": 0,
+            "9": 1,
+            "10": 1
+        },
+        "score": 0,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "a562626d-3fdb-4db3-bedd-5041a6add569",
+        "user_id": "11112",
+        "timestamp": "2026-06-15T15:10:44.486847",
+        "answers": {
+            "1": 3,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "5": null,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1,
+            "10": 1
+        },
+        "score": 0,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "2eee05d1-0c61-4144-afa0-d18e5db09a46",
+        "user_id": "11112",
+        "timestamp": "2026-06-15T15:10:52.348473",
+        "answers": {
+            "1": 3,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "5": 2,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1,
+            "10": 1
+        },
+        "score": 0,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "c8ab297b-dad4-4b31-9940-5bbf08a3ee27",
+        "user_id": "099",
+        "timestamp": "2026-06-15T15:14:03.810661",
+        "answers": {
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "6": 2,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 0
+        },
+        "score": 0,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "7b28aead-69a7-4f34-9f7c-16e945508f6a",
+        "user_id": "gg123",
+        "timestamp": "2026-06-15T15:17:22.040471",
+        "answers": {
+            "1": 0,
+            "2": 1,
+            "3": 2,
+            "4": 3,
+            "5": 0,
+            "6": 1,
+            "7": 2,
+            "8": 1,
+            "9": 0,
+            "10": 0
+        },
+        "score": 0,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "34645207-e418-4c7b-96c6-3b4a80b0d6d1",
+        "user_id": "rtt",
+        "timestamp": "2026-06-15T15:19:35.912546",
+        "answers": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 1,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0
+        },
+        "score": 20,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "08966c9b-3b53-4a48-a5de-51694f20afc8",
+        "user_id": "0757136062",
+        "timestamp": "2026-06-17T09:26:53.443840",
+        "answers": {
+            "1": 0,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "6": 3,
+            "7": 1,
+            "8": 3,
+            "9": 0,
+            "10": 0
+        },
+        "score": 14,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "ad96b8cd-4ab1-468f-8fc4-84dbe3613bc7",
+        "user_id": "test_user_001",
+        "timestamp": "2026-06-17T09:30:43.256082",
+        "answers": {
+            "1": 3,
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 2,
+            "7": 3,
+            "8": 3,
+            "9": 1,
+            "10": 0
+        },
+        "score": 16,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "46a8a953-f456-4256-a60b-950f6101215e",
+        "user_id": "test_user_002",
+        "timestamp": "2026-06-17T09:30:43.257556",
+        "answers": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 0,
+            "6": 2,
+            "7": 2,
+            "8": 3,
+            "9": 2,
+            "10": 0
+        },
+        "score": 14,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "6aa9e679-68b0-42db-8b57-0317090ecf8d",
+        "user_id": "test_user_003",
+        "timestamp": "2026-06-17T09:30:43.258708",
+        "answers": {
+            "1": 0,
+            "2": 3,
+            "3": 0,
+            "4": 0,
+            "5": 2,
+            "6": 3,
+            "7": 2,
+            "8": 1,
+            "9": 2,
+            "10": 1
+        },
+        "score": 13,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "2b7e727b-dfde-415a-ac74-c97fc6ca246d",
+        "user_id": "test_user_004",
+        "timestamp": "2026-06-17T09:30:43.259993",
+        "answers": {
+            "1": 0,
+            "2": 1,
+            "3": 0,
+            "4": 2,
+            "5": 3,
+            "6": 2,
+            "7": 2,
+            "8": 1,
+            "9": 1,
+            "10": 3
+        },
+        "score": 12,
+        "risk_tier": "MONITOR_RESOURCE",
+        "q10_override": false
+    },
+    {
+        "id": "7424c48b-018e-4f6e-a161-8bb4ad8bf6b7",
+        "user_id": "test_user_005",
+        "timestamp": "2026-06-17T09:30:43.260833",
+        "answers": {
+            "1": 3,
+            "2": 3,
+            "3": 2,
+            "4": 1,
+            "5": 1,
+            "6": 2,
+            "7": 3,
+            "8": 1,
+            "9": 1,
+            "10": 1
+        },
+        "score": 17,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "fb4f0de9-5426-492d-8ee7-c8f7abac57b3",
+        "user_id": "test_user_006",
+        "timestamp": "2026-06-17T09:30:43.261766",
+        "answers": {
+            "1": 0,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "5": 3,
+            "6": 1,
+            "7": 1,
+            "8": 0,
+            "9": 1,
+            "10": 3
+        },
+        "score": 12,
+        "risk_tier": "MONITOR_RESOURCE",
+        "q10_override": false
+    },
+    {
+        "id": "4a65b5d7-9b12-4a0b-87ca-9904c23239fd",
+        "user_id": "test_user_007",
+        "timestamp": "2026-06-17T09:30:43.263013",
+        "answers": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 2,
+            "5": 0,
+            "6": 2,
+            "7": 0,
+            "8": 0,
+            "9": 2,
+            "10": 1
+        },
+        "score": 21,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "443588b1-3989-4ae9-83f5-f1ea42f8705a",
+        "user_id": "test_user_008",
+        "timestamp": "2026-06-17T09:30:43.264163",
+        "answers": {
+            "1": 0,
+            "2": 0,
+            "3": 2,
+            "4": 1,
+            "5": 3,
+            "6": 3,
+            "7": 1,
+            "8": 2,
+            "9": 0,
+            "10": 0
+        },
+        "score": 11,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "bf8dde3a-aeb0-4e82-ac2b-470fca414064",
+        "user_id": "test_user_009",
+        "timestamp": "2026-06-17T09:30:43.265375",
+        "answers": {
+            "1": 0,
+            "2": 0,
+            "3": 2,
+            "4": 3,
+            "5": 3,
+            "6": 0,
+            "7": 3,
+            "8": 1,
+            "9": 0,
+            "10": 1
+        },
+        "score": 14,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "3ad5a392-de50-4abd-96cf-21f9f4f046ac",
+        "user_id": "test_user_010",
+        "timestamp": "2026-06-17T09:30:43.266617",
+        "answers": {
+            "1": 2,
+            "2": 2,
+            "3": 3,
+            "4": 3,
+            "5": 0,
+            "6": 1,
+            "7": 0,
+            "8": 1,
+            "9": 2,
+            "10": 1
+        },
+        "score": 20,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "5710cd21-19a2-4b97-9717-b0a7ff657827",
+        "user_id": "test_user_001",
+        "timestamp": "2026-06-17T09:35:05.588516",
+        "answers": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 0,
+            "5": 3,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 2,
+            "10": 0
+        },
+        "score": 16,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "b1d4f94f-5fda-4721-9bc8-045b3bece6bb",
+        "user_id": "test_user_002",
+        "timestamp": "2026-06-17T09:35:05.590844",
+        "answers": {
+            "1": 3,
+            "2": 0,
+            "3": 3,
+            "4": 3,
+            "5": 1,
+            "6": 0,
+            "7": 1,
+            "8": 1,
+            "9": 1,
+            "10": 1
+        },
+        "score": 19,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "3ee68be1-c52f-4817-b8e9-48f236f64618",
+        "user_id": "test_user_003",
+        "timestamp": "2026-06-17T09:35:05.592082",
+        "answers": {
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 0,
+            "5": 1,
+            "6": 2,
+            "7": 2,
+            "8": 2,
+            "9": 3,
+            "10": 0
+        },
+        "score": 11,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "d82c8ffa-f4b3-4d24-818d-b0afd7ea99c5",
+        "user_id": "test_user_004",
+        "timestamp": "2026-06-17T09:35:05.593141",
+        "answers": {
+            "1": 3,
+            "2": 3,
+            "3": 1,
+            "4": 3,
+            "5": 0,
+            "6": 0,
+            "7": 3,
+            "8": 0,
+            "9": 3,
+            "10": 2
+        },
+        "score": 21,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "62318b66-7048-4607-9535-8edb453fb234",
+        "user_id": "test_user_005",
+        "timestamp": "2026-06-17T09:35:05.594132",
+        "answers": {
+            "1": 2,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 2,
+            "10": 2
+        },
+        "score": 10,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "cd7f4654-f1d1-4d2f-9d91-29a01e2fdfac",
+        "user_id": "test_user_006",
+        "timestamp": "2026-06-17T09:35:05.595085",
+        "answers": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 0,
+            "5": 1,
+            "6": 2,
+            "7": 3,
+            "8": 1,
+            "9": 3,
+            "10": 0
+        },
+        "score": 13,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "43efe8ac-685a-4edd-9598-438feb44d9b7",
+        "user_id": "test_user_007",
+        "timestamp": "2026-06-17T09:35:05.596107",
+        "answers": {
+            "1": 1,
+            "2": 3,
+            "3": 2,
+            "4": 0,
+            "5": 0,
+            "6": 1,
+            "7": 1,
+            "8": 1,
+            "9": 0,
+            "10": 3
+        },
+        "score": 17,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": false
+    },
+    {
+        "id": "9250b7a7-d148-451a-8820-9492741196fc",
+        "user_id": "test_user_008",
+        "timestamp": "2026-06-17T09:35:05.597219",
+        "answers": {
+            "1": 0,
+            "2": 3,
+            "3": 1,
+            "4": 3,
+            "5": 3,
+            "6": 2,
+            "7": 1,
+            "8": 3,
+            "9": 2,
+            "10": 3
+        },
+        "score": 12,
+        "risk_tier": "MONITOR_RESOURCE",
+        "q10_override": false
+    },
+    {
+        "id": "063e1ac9-11fc-453f-8b8a-379785ed7ce5",
+        "user_id": "test_user_009",
+        "timestamp": "2026-06-17T09:35:05.598213",
+        "answers": {
+            "1": 2,
+            "2": 2,
+            "3": 3,
+            "4": 0,
+            "5": 0,
+            "6": 3,
+            "7": 3,
+            "8": 0,
+            "9": 2,
+            "10": 1
+        },
+        "score": 13,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "185f8374-26df-419f-9163-4f23bf79f382",
+        "user_id": "test_user_010",
+        "timestamp": "2026-06-17T09:35:05.599223",
+        "answers": {
+            "1": 3,
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "5": 3,
+            "6": 1,
+            "7": 0,
+            "8": 1,
+            "9": 3,
+            "10": 2
+        },
+        "score": 15,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "8e4a7ed8-318e-464e-99d3-9280cf3c22cf",
+        "user_id": "test_user_001",
+        "timestamp": "2026-06-17T09:36:39.608864",
+        "answers": {
+            "1": 1,
+            "2": 0,
+            "3": 2,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 3,
+            "8": 1,
+            "9": 0,
+            "10": 1
+        },
+        "score": 15,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "8bede4ba-0009-486d-88b6-fb2335c460df",
+        "user_id": "test_user_002",
+        "timestamp": "2026-06-17T09:36:41.203179",
+        "answers": {
+            "1": 0,
+            "2": 1,
+            "3": 1,
+            "4": 2,
+            "5": 0,
+            "6": 2,
+            "7": 2,
+            "8": 1,
+            "9": 3,
+            "10": 2
+        },
+        "score": 13,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "1ffc77ee-6313-4a8c-b95e-9fbcce294871",
+        "user_id": "test_user_003",
+        "timestamp": "2026-06-17T09:36:41.507403",
+        "answers": {
+            "1": 1,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 1,
+            "6": 2,
+            "7": 0,
+            "8": 0,
+            "9": 3,
+            "10": 0
+        },
+        "score": 19,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "cd15879c-9219-4864-b6ca-506eb2a10f66",
+        "user_id": "test_user_004",
+        "timestamp": "2026-06-17T09:36:41.784538",
+        "answers": {
+            "1": 3,
+            "2": 0,
+            "3": 0,
+            "4": 2,
+            "5": 1,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 1,
+            "10": 2
+        },
+        "score": 22,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "d0bcf0aa-7263-4bc8-8da6-1b3af1b397b6",
+        "user_id": "test_user_005",
+        "timestamp": "2026-06-17T09:36:42.065409",
+        "answers": {
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 2,
+            "5": 0,
+            "6": 2,
+            "7": 1,
+            "8": 2,
+            "9": 2,
+            "10": 3
+        },
+        "score": 10,
+        "risk_tier": "MONITOR_RESOURCE",
+        "q10_override": false
+    },
+    {
+        "id": "af75ad93-3adb-4f3e-bfe7-7b75e0e41d15",
+        "user_id": "test_user_006",
+        "timestamp": "2026-06-17T09:36:42.350224",
+        "answers": {
+            "1": 3,
+            "2": 1,
+            "3": 2,
+            "4": 1,
+            "5": 0,
+            "6": 3,
+            "7": 1,
+            "8": 3,
+            "9": 3,
+            "10": 2
+        },
+        "score": 12,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "688b4359-83c3-48ac-a595-af2dfd949184",
+        "user_id": "test_user_007",
+        "timestamp": "2026-06-17T09:36:42.634932",
+        "answers": {
+            "1": 0,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 3,
+            "6": 3,
+            "7": 3,
+            "8": 2,
+            "9": 1,
+            "10": 2
+        },
+        "score": 8,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "e68911ea-decb-4595-b94c-66f5ff9fd654",
+        "user_id": "test_user_008",
+        "timestamp": "2026-06-17T09:36:42.915668",
+        "answers": {
+            "1": 3,
+            "2": 1,
+            "3": 0,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1,
+            "9": 0,
+            "10": 1
+        },
+        "score": 21,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "3a40748c-4fac-45bc-ae99-b642ab59880b",
+        "user_id": "test_user_009",
+        "timestamp": "2026-06-17T09:36:43.198138",
+        "answers": {
+            "1": 2,
+            "2": 3,
+            "3": 3,
+            "4": 2,
+            "5": 3,
+            "6": 0,
+            "7": 3,
+            "8": 1,
+            "9": 2,
+            "10": 2
+        },
+        "score": 14,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "72f451ba-88de-4083-8903-5f8f0fb0cb4c",
+        "user_id": "test_user_010",
+        "timestamp": "2026-06-17T09:36:43.478746",
+        "answers": {
+            "1": 0,
+            "2": 2,
+            "3": 0,
+            "4": 3,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 0,
+            "9": 2,
+            "10": 3
+        },
+        "score": 18,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": false
+    },
+    {
+        "id": "e867ace4-8144-4946-bbf4-a70b4522a0ba",
+        "user_id": "test_user_001",
+        "timestamp": "2026-06-17T09:41:11.496011",
+        "answers": {
+            "1": {
+                "index": 1,
+                "text": "Not quite so much now"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "4": {
+                "index": 1,
+                "text": "Hardly ever"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 1,
+                "text": "Yes, sometimes I haven't been coping as well"
+            },
+            "7": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "10": {
+                "index": 2,
+                "text": "Hardly ever"
+            }
+        },
+        "score": 13,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "b5539f07-a873-4c7e-a55e-b06e79eada97",
+        "user_id": "test_user_002",
+        "timestamp": "2026-06-17T09:41:12.739732",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 0,
+                "text": "No, not at all"
+            },
+            "5": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "6": {
+                "index": 1,
+                "text": "Yes, sometimes I haven't been coping as well"
+            },
+            "7": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 2,
+                "text": "Hardly ever"
+            }
+        },
+        "score": 8,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "b0e4ac59-13cb-4dcb-87b6-2e30413969ae",
+        "user_id": "test_user_003",
+        "timestamp": "2026-06-17T09:41:13.044791",
+        "answers": {
+            "1": {
+                "index": 3,
+                "text": "Not at all"
+            },
+            "2": {
+                "index": 3,
+                "text": "Hardly at all"
+            },
+            "3": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "4": {
+                "index": 3,
+                "text": "Yes, very often"
+            },
+            "5": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "6": {
+                "index": 0,
+                "text": "Yes, most of the time I haven't been able to cope"
+            },
+            "7": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "10": {
+                "index": 1,
+                "text": "Sometimes"
+            }
+        },
+        "score": 20,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "c54de2be-b2be-4b20-b06b-98286a13f833",
+        "user_id": "test_user_004",
+        "timestamp": "2026-06-17T09:41:13.317452",
+        "answers": {
+            "1": {
+                "index": 2,
+                "text": "Definitely not so much now"
+            },
+            "2": {
+                "index": 2,
+                "text": "Definitely less than I used to"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 3,
+                "text": "Yes, very often"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 1,
+                "text": "Yes, sometimes I haven't been coping as well"
+            },
+            "7": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 19,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "65f68cab-7b18-4fd9-9ae8-d08e818cb273",
+        "user_id": "test_user_005",
+        "timestamp": "2026-06-17T09:41:13.593527",
+        "answers": {
+            "1": {
+                "index": 1,
+                "text": "Not quite so much now"
+            },
+            "2": {
+                "index": 3,
+                "text": "Hardly at all"
+            },
+            "3": {
+                "index": 1,
+                "text": "Yes, some of the time"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 1,
+                "text": "Yes, sometimes I haven't been coping as well"
+            },
+            "7": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "8": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "9": {
+                "index": 2,
+                "text": "Only occasionally"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 21,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "4ebc509d-91e9-47b3-9a4b-07f36687297f",
+        "user_id": "test_user_006",
+        "timestamp": "2026-06-17T09:41:13.869220",
+        "answers": {
+            "1": {
+                "index": 1,
+                "text": "Not quite so much now"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 1,
+                "text": "Yes, some of the time"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "6": {
+                "index": 1,
+                "text": "Yes, sometimes I haven't been coping as well"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 18,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "3023b76a-22f6-49a3-8cae-6a099836d140",
+        "user_id": "test_user_007",
+        "timestamp": "2026-06-17T09:41:14.139648",
+        "answers": {
+            "1": {
+                "index": 3,
+                "text": "Not at all"
+            },
+            "2": {
+                "index": 2,
+                "text": "Definitely less than I used to"
+            },
+            "3": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "4": {
+                "index": 3,
+                "text": "Yes, very often"
+            },
+            "5": {
+                "index": 2,
+                "text": "Not much"
+            },
+            "6": {
+                "index": 0,
+                "text": "Yes, most of the time I haven't been able to cope"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "10": {
+                "index": 1,
+                "text": "Sometimes"
+            }
+        },
+        "score": 21,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "69da8d1b-9618-4455-8cfd-5c6a89c30fac",
+        "user_id": "test_user_008",
+        "timestamp": "2026-06-17T09:41:14.413847",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 1,
+                "text": "Yes, some of the time"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "6": {
+                "index": 3,
+                "text": "No, I have been coping as well as ever"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "9": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "10": {
+                "index": 1,
+                "text": "Sometimes"
+            }
+        },
+        "score": 11,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "4a568bfd-061e-4e4b-b5b1-88f0eacf8f25",
+        "user_id": "test_user_009",
+        "timestamp": "2026-06-17T09:41:14.689140",
+        "answers": {
+            "1": {
+                "index": 3,
+                "text": "Not at all"
+            },
+            "2": {
+                "index": 2,
+                "text": "Definitely less than I used to"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 3,
+                "text": "Yes, very often"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 1,
+                "text": "Yes, sometimes I haven't been coping as well"
+            },
+            "7": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 17,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "e414e3e6-0882-4e32-bf27-456a1b830b8c",
+        "user_id": "test_user_010",
+        "timestamp": "2026-06-17T09:41:14.962739",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 3,
+                "text": "Hardly at all"
+            },
+            "3": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "6": {
+                "index": 1,
+                "text": "Yes, sometimes I haven't been coping as well"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "10": {
+                "index": 3,
+                "text": "Never"
+            }
+        },
+        "score": 16,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": false
+    },
+    {
+        "id": "0b57e0c1-6b1d-450d-9ed6-5958eadb2ba9",
+        "user_id": "0767234578598",
+        "timestamp": "2026-06-17T12:07:41.928786",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 2,
+                "text": "Definitely less than I used to"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 2,
+                "text": "Not much"
+            },
+            "6": {
+                "index": 0,
+                "text": "Yes, most of the time I haven't been able to cope"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 18,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "635804ea-f147-4699-abd8-890fc0885ddc",
+        "user_id": "test_user_001",
+        "timestamp": "2026-06-18T08:01:34.584226",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 3,
+                "text": "Yes, very often"
+            },
+            "5": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "6": {
+                "index": 2,
+                "text": "No, most of the time I have coped quite well"
+            },
+            "7": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "8": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 2,
+                "text": "Hardly ever"
+            }
+        },
+        "score": 11,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "6f19fc11-5d54-4efe-b248-a890460618d7",
+        "user_id": "test_user_002",
+        "timestamp": "2026-06-18T08:01:34.585569",
+        "answers": {
+            "1": {
+                "index": 2,
+                "text": "Definitely not so much now"
+            },
+            "2": {
+                "index": 3,
+                "text": "Hardly at all"
+            },
+            "3": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "4": {
+                "index": 0,
+                "text": "No, not at all"
+            },
+            "5": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "6": {
+                "index": 2,
+                "text": "No, most of the time I have coped quite well"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 2,
+                "text": "Only occasionally"
+            },
+            "10": {
+                "index": 3,
+                "text": "Never"
+            }
+        },
+        "score": 14,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": false
+    },
+    {
+        "id": "0e2b630e-05fa-4cbd-a4e0-f97f3e894d08",
+        "user_id": "test_user_003",
+        "timestamp": "2026-06-18T08:01:34.586981",
+        "answers": {
+            "1": {
+                "index": 1,
+                "text": "Not quite so much now"
+            },
+            "2": {
+                "index": 2,
+                "text": "Definitely less than I used to"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 3,
+                "text": "Yes, very often"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 0,
+                "text": "Yes, most of the time I haven't been able to cope"
+            },
+            "7": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 3,
+                "text": "Never"
+            }
+        },
+        "score": 18,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": false
+    },
+    {
+        "id": "e72ce728-e3ba-41d6-9553-e2dc3d77e322",
+        "user_id": "test_user_004",
+        "timestamp": "2026-06-18T08:01:34.588232",
+        "answers": {
+            "1": {
+                "index": 2,
+                "text": "Definitely not so much now"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 3,
+                "text": "No, I have been coping as well as ever"
+            },
+            "7": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "10": {
+                "index": 2,
+                "text": "Hardly ever"
+            }
+        },
+        "score": 13,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "b0db88b7-45f2-4fc9-8f24-d50e30df6833",
+        "user_id": "test_user_005",
+        "timestamp": "2026-06-18T08:01:34.589566",
+        "answers": {
+            "1": {
+                "index": 3,
+                "text": "Not at all"
+            },
+            "2": {
+                "index": 2,
+                "text": "Definitely less than I used to"
+            },
+            "3": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "4": {
+                "index": 3,
+                "text": "Yes, very often"
+            },
+            "5": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "6": {
+                "index": 2,
+                "text": "No, most of the time I have coped quite well"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "10": {
+                "index": 3,
+                "text": "Never"
+            }
+        },
+        "score": 18,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": false
+    },
+    {
+        "id": "7f4fd101-d552-4b6e-8675-d260468f40e9",
+        "user_id": "test_user_006",
+        "timestamp": "2026-06-18T08:01:34.590906",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 1,
+                "text": "Rather less than I used to"
+            },
+            "3": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "6": {
+                "index": 0,
+                "text": "Yes, most of the time I haven't been able to cope"
+            },
+            "7": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "8": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "9": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 15,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "aa4c4a36-b764-47fa-8225-41bc13aa6849",
+        "user_id": "test_user_007",
+        "timestamp": "2026-06-18T08:01:34.592296",
+        "answers": {
+            "1": {
+                "index": 1,
+                "text": "Not quite so much now"
+            },
+            "2": {
+                "index": 3,
+                "text": "Hardly at all"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 1,
+                "text": "Hardly ever"
+            },
+            "5": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "6": {
+                "index": 3,
+                "text": "No, I have been coping as well as ever"
+            },
+            "7": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "8": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "9": {
+                "index": 2,
+                "text": "Only occasionally"
+            },
+            "10": {
+                "index": 1,
+                "text": "Sometimes"
+            }
+        },
+        "score": 13,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "288bbae6-da70-44af-bccc-6010ce453eed",
+        "user_id": "test_user_008",
+        "timestamp": "2026-06-18T08:01:34.593568",
+        "answers": {
+            "1": {
+                "index": 2,
+                "text": "Definitely not so much now"
+            },
+            "2": {
+                "index": 3,
+                "text": "Hardly at all"
+            },
+            "3": {
+                "index": 1,
+                "text": "Yes, some of the time"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 2,
+                "text": "Not much"
+            },
+            "6": {
+                "index": 2,
+                "text": "No, most of the time I have coped quite well"
+            },
+            "7": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "8": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "9": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "10": {
+                "index": 1,
+                "text": "Sometimes"
+            }
+        },
+        "score": 17,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "9c5211ec-bba0-4a0d-b906-5ee89374abcf",
+        "user_id": "test_user_009",
+        "timestamp": "2026-06-18T08:01:34.595024",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 1,
+                "text": "Rather less than I used to"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 1,
+                "text": "Hardly ever"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 3,
+                "text": "No, I have been coping as well as ever"
+            },
+            "7": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "8": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "9": {
+                "index": 2,
+                "text": "Only occasionally"
+            },
+            "10": {
+                "index": 1,
+                "text": "Sometimes"
+            }
+        },
+        "score": 13,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "2e244f10-f743-4a06-91d8-b2e8ed88e33d",
+        "user_id": "test_user_010",
+        "timestamp": "2026-06-18T08:01:34.596467",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 1,
+                "text": "Rather less than I used to"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 1,
+                "text": "Yes, sometimes I haven't been coping as well"
+            },
+            "7": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 3,
+                "text": "Never"
+            }
+        },
+        "score": 13,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": false
+    }
+]
