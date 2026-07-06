@@ -1,52 +1,29 @@
 import os
-import sys
 from dotenv import load_dotenv
+from supabase import create_client
 
-def check_supabase():
-    print("--- Supabase Connection Diagnostic ---")
-    
-    # 1. Check .env file
-    if os.path.exists(".env"):
-        print("[✓] .env file found.")
-    else:
-        print("[✗] .env file NOT found. Create a .env file with your SUPABASE_URL and SUPABASE_KEY.")
-        return
+print("--- Supabase Connection Diagnostic ---")
+load_dotenv()
 
-    # 2. Load environment variables
-    load_dotenv()
-    url = os.environ.get("SUPABASE_URL")
-    key = os.environ.get("SUPABASE_KEY")
+raw_url = os.environ.get("SUPABASE_URL", "").strip().strip('"').strip("'").rstrip("/")
+supabase_key = os.environ.get("SUPABASE_KEY", "").strip().strip('"').strip("'")
 
-    if url:
-        print(f"[✓] SUPABASE_URL found: {url[:20]}...")
-    else:
-        print("[✗] SUPABASE_URL missing from .env")
-        
-    if key:
-        print(f"[✓] SUPABASE_KEY found: {key[:10]}...")
-    else:
-        print("[✗] SUPABASE_KEY missing from .env")
+# Enforce https:// prefix automatically if it's missing
+if raw_url and not raw_url.startswith("http://") and not raw_url.startswith("https://"):
+    supabase_url = f"https://{raw_url}"
+else:
+    supabase_url = raw_url
 
-    if not url or not key:
-        return
+print(f"[?] Cleaned URL: {supabase_url}")
+print(f"[?] Cleaned KEY: {supabase_key[:15]}...")
 
-    # 3. Try to initialize client
-    try:
-        from supabase import create_client
-        supabase = create_client(url, key)
-        print("[✓] Supabase client initialized.")
-    except Exception as e:
-        print(f"[✗] Failed to initialize Supabase client: {e}")
-        return
+try:
+    supabase = create_client(supabase_url, supabase_key)
+    print("🚀 SUCCESS: Supabase client initialized perfectly!")
 
-    # 4. Try to query the table
-    try:
-        # Just check if the table exists by doing a limit 0 select
-        supabase.table("assessments").select("*").limit(0).execute()
-        print("[✓] Successfully connected to 'assessments' table.")
-    except Exception as e:
-        print(f"[✗] Failed to connect to 'assessments' table: {e}")
-        print("    Ensure you have run the SQL in schema.sql in your Supabase SQL Editor.")
+    # Test an actual ping to your table
+    res = supabase.table("assessments").select("*").limit(1).execute()
+    print("✅ DATABASE CONNECTED: Successfully queried 'assessments' table.")
 
-if __name__ == "__main__":
-    check_supabase()
+except Exception as e:
+    print(f"❌ Failed to initialize Supabase client: {e}")

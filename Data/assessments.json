@@ -1888,5 +1888,367 @@
         "score": 13,
         "risk_tier": "HIGH_RISK",
         "q10_override": false
+    },
+    {
+        "id": "82ada56c-fc2f-4dbf-855d-5ee46df01346",
+        "user_id": "0782544537",
+        "timestamp": "2026-06-30T10:28:01.582750",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "6": {
+                "index": 0,
+                "text": "Yes, most of the time I haven't been able to cope"
+            },
+            "7": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "8": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 20,
+        "risk_tier": "HIGH_RISK",
+        "q10_override": true
+    },
+    {
+        "id": "d02027cd-378b-494c-8a39-719d29bd7a47",
+        "user_id": "0757136062",
+        "timestamp": "2026-06-30T10:48:58.401235",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "6": {
+                "index": 3,
+                "text": "No, I have been coping as well as ever"
+            },
+            "7": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "8": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "9": {
+                "index": 2,
+                "text": "Only occasionally"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 14,
+        "risk_tier": "CRITICAL_CRISIS",
+        "q10_override": true
+    },
+    {
+        "id": "da22cd62-658d-40cf-80ae-45e853626cbd",
+        "user_id": "123233",
+        "timestamp": "2026-06-30T11:01:19.294963",
+        "answers": {
+            "1": {
+                "index": 1,
+                "text": "Not quite so much now"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "4": {
+                "index": 0,
+                "text": "No, not at all"
+            },
+            "5": {
+                "index": 2,
+                "text": "Not much"
+            },
+            "6": {
+                "index": 0,
+                "text": "Yes, most of the time I haven't been able to cope"
+            },
+            "7": {
+                "index": 1,
+                "text": "Yes, sometimes"
+            },
+            "8": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "9": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 14,
+        "risk_tier": "CRITICAL_CRISIS",
+        "q10_override": true
+    },
+    {
+        "id": "e9d7ea19-b794-4459-b2b8-54a3137327d6",
+        "user_id": "gg123",
+        "timestamp": "2026-06-30T11:06:12.140764",
+        "answers": {
+            "1": {
+                "index": 1,
+                "text": "Not quite so much now"
+            },
+            "2": {
+                "index": 3,
+                "text": "Hardly at all"
+            },
+            "3": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "4": {
+                "index": 2,
+                "text": "Yes, sometimes"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 2,
+                "text": "No, most of the time I have coped quite well"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "9": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 19,
+        "q10_score": 3,
+        "database_key": "PPD_CRISIS_OVERRIDE",
+        "risk_tier": "CRITICAL_CRISIS",
+        "q10_override": true,
+        "dashboard_priority": "P0_CRITICAL",
+        "bypass_queue_delay": true
+    },
+    {
+        "id": "3cc79d27-56bc-4c3a-8d03-00a120035b3e",
+        "user_id": "eer",
+        "timestamp": "2026-06-30T11:13:33.678457",
+        "answers": {
+            "1": {
+                "index": 1,
+                "text": "Not quite so much now"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 3,
+                "text": "No, never"
+            },
+            "4": {
+                "index": 3,
+                "text": "Yes, very often"
+            },
+            "5": {
+                "index": 2,
+                "text": "Not much"
+            },
+            "6": {
+                "index": 1,
+                "text": "Yes, sometimes I haven't been coping as well"
+            },
+            "7": {
+                "index": 2,
+                "text": "Not very often"
+            },
+            "8": {
+                "index": 3,
+                "text": "No, not at all"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 14,
+        "q10_score": 3,
+        "database_key": "PPD_CRISIS_OVERRIDE",
+        "risk_tier": "CRITICAL_CRISIS",
+        "q10_override": true,
+        "dashboard_priority": "P0_CRITICAL",
+        "bypass_queue_delay": true
+    },
+    {
+        "id": "e6fd3bdd-939c-4ecb-9957-07ce36829778",
+        "user_id": "2222",
+        "timestamp": "2026-06-30T11:14:27.066802",
+        "answers": {
+            "1": {
+                "index": 1,
+                "text": "Not quite so much now"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "4": {
+                "index": 0,
+                "text": "No, not at all"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 0,
+                "text": "Yes, most of the time I haven't been able to cope"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 1,
+                "text": "Yes, quite often"
+            },
+            "9": {
+                "index": 2,
+                "text": "Only occasionally"
+            },
+            "10": {
+                "index": 2,
+                "text": "Hardly ever"
+            }
+        },
+        "score": 17,
+        "q10_score": 1,
+        "database_key": "PPD_CRISIS_OVERRIDE",
+        "risk_tier": "CRITICAL_CRISIS",
+        "q10_override": true,
+        "dashboard_priority": "P0_CRITICAL",
+        "bypass_queue_delay": true
+    },
+    {
+        "id": "41c63307-b6a8-45c9-8729-a55ef9989330",
+        "user_id": "a",
+        "timestamp": "2026-07-06T06:25:17.292086",
+        "answers": {
+            "1": {
+                "index": 0,
+                "text": "As much as I always could"
+            },
+            "2": {
+                "index": 0,
+                "text": "As much as I ever did"
+            },
+            "3": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "4": {
+                "index": 0,
+                "text": "No, not at all"
+            },
+            "5": {
+                "index": 0,
+                "text": "Yes, quite a lot"
+            },
+            "6": {
+                "index": 0,
+                "text": "Yes, most of the time I haven't been able to cope"
+            },
+            "7": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "8": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "9": {
+                "index": 0,
+                "text": "Yes, most of the time"
+            },
+            "10": {
+                "index": 0,
+                "text": "Yes, quite often"
+            }
+        },
+        "score": 21,
+        "risk_tier": "CRITICAL_CRISIS",
+        "q10_override": true
     }
 ]

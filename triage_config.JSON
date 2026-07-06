@@ -1,0 +1,84 @@
+{
+  "EPDS_TRIAGE_MATRIX": [
+    {
+      "database_key": "PPD_CRISIS_OVERRIDE",
+      "priority": 1,
+      "conditions": {
+        "q10_min": 1,
+        "q10_max": 3,
+        "total_min": 0,
+        "total_max": 30
+      },
+      "clinical_meta": {
+        "risk_tier": "CRITICAL_CRISIS",
+        "bypass_queue_delay": true,
+        "ui_theme": "emergency_red",
+        "dashboard_priority": "P0_CRITICAL",
+        "dispatch_sms": true
+      },
+      "copy": {
+        "en": "Mama, thank you for being honest with us. We see that you are experiencing intense, dangerous pain right now, and your thoughts are turning toward wanting to harm yourself. Please stay right where you are. We are holding your hand. This is an immediate medical emergency, and your safety is all that matters. We have sent an instant priority alert to our emergency clinical response team. Please tap the red button below to call our 24/7 crisis counselor immediately, or tap to connect with an emergency midwife at Kawempe Referral Hospital. Help is here right now."
+      }
+    },
+    {
+      "database_key": "PPD_HIGH_01",
+      "priority": 2,
+      "conditions": {
+        "q10_min": 0,
+        "q10_max": 0,
+        "total_min": 13,
+        "total_max": 30
+      },
+      "clinical_meta": {
+        "risk_tier": "HIGH_RISK",
+        "bypass_queue_delay": false,
+        "ui_theme": "alert_orange",
+        "dashboard_priority": "P1_URGENT",
+        "dispatch_sms": true
+      },
+      "copy": {
+        "en": "Hello Mama. Thank you for trusting us with your answers. They show that you are carrying an incredibly heavy emotional burden right now, and you are likely experiencing clinical postpartum exhaustion or depression. Please listen to us: this is not your fault, and it does not make you a bad mother. Your body and mind have been through a massive change. We have placed your file at the top of our clinical review queue. Within the next 2 hours, a dedicated midwife from our partner hospital will call you from a private number to talk, listen, and support you. You do not have to carry this alone."
+      }
+    },
+    {
+      "database_key": "PPD_MODERATE_01",
+      "priority": 3,
+      "conditions": {
+        "q10_min": 0,
+        "q10_max": 0,
+        "total_min": 9,
+        "total_max": 12
+      },
+      "clinical_meta": {
+        "risk_tier": "MODERATE_RISK",
+        "bypass_queue_delay": false,
+        "ui_theme": "warning_yellow",
+        "dashboard_priority": "P2_ROUTINE",
+        "dispatch_sms": false
+      },
+      "copy": {
+        "en": "Hello Mama. Thank you for completing these questions. Your answers show that you are feeling quite overwhelmed and anxious right now. Please know that you are not alone, and many new mothers experience this heavy feeling. This week, try to ask someone you trust to hold the baby for just 30 minutes so you can rest. We want to support you. A village health worker will send you a text message tomorrow just to check in on you. If you feel much worse before then, please press the green 'Call Doctor' button in your app immediately."
+      }
+    },
+    {
+      "database_key": "PPD_LOW_01",
+      "priority": 4,
+      "conditions": {
+        "q10_min": 0,
+        "q10_max": 0,
+        "total_min": 0,
+        "total_max": 8
+      },
+      "clinical_meta": {
+        "risk_tier": "LOW_RISK",
+        "bypass_queue_delay": false,
+        "ui_theme": "standard_green",
+        "dashboard_priority": "P3_LOW",
+        "dispatch_sms": false
+      },
+      "copy": {
+        "en": "Hello Mama! Thank you for sharing how you feel. Your score shows you are adjusting beautifully to your postpartum journey. It is completely normal to have tiring days, but your emotional health is strong right now. Keep resting when the baby rests and lean on your family or village support system. We are here with you every step of the way!"
+      }
+    }
+  ]
+}
