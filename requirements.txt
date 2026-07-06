@@ -1,6 +1,8 @@
+# requirements.txt
 supabase
 python-dotenv
 streamlit
 fastapi
 uvicorn
 pydantic
+gunicorn
