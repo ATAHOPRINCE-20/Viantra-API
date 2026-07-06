@@ -4,67 +4,66 @@ from epds_data import QUESTIONS
 from epds_engine import EPDSEngine
 from storage import save_assessment
 
-
 st.title("EPDS Assessment System")
 
-user_id = st.text_input("Phone Number")
+# Wrap questionnaire processing inside a formal form block
+with st.form("epds_form"):
+    user_id = st.text_input("Phone Number (User ID)")
 
-answers = {}
+    answers = {}
 
-# -----------------------------
-# QUESTIONS UI
-# -----------------------------
-for q_num, q_data in QUESTIONS.items():
+    for q_num, q_data in QUESTIONS.items():
+        st.subheader(f"Question {q_num}")
+        choice = st.radio(
+            q_data["question"],
+            q_data["options"],
+            index=None,
+            key=f"q{q_num}"
+        )
 
-    st.subheader(f"Question {q_num}")
+        if choice is None:
+            answers[q_num] = None
+        else:
+            answers[q_num] = q_data["options"].index(choice)
 
-    choice = st.radio(
-        q_data["question"],
-        q_data["options"],
-        index=None,
-        key=f"q{q_num}"
-    )
+    st.divider()
+    submit_clicked = st.form_submit_button("Submit Assessment")
 
-    if choice is None:
-        answers[q_num] = None
-    else:
-        answers[q_num] = q_data["options"].index(choice)
-
-st.divider()
-
-# -----------------------------
-# SUBMIT
-# -----------------------------
-if st.button("Submit Assessment"):
-
+if submit_clicked:
     if not user_id:
-        st.error("User ID is required")
+        st.error("User ID (Phone Number) is required to save assessments.")
+        st.stop()
+
+    # Ensure all 10 answers are filled
+    incomplete_questions = [q for q, val in answers.items() if val is None]
+    if incomplete_questions:
+        st.error(f"Please answer all questions before submitting. Missing: {incomplete_questions}")
         st.stop()
 
     engine = EPDSEngine()
-    result = engine.evaluate(answers)
+    try:
+        result = engine.evaluate(answers)
 
-    # Prepare answers for storage (include text)
-    detailed_answers = {}
-    for q_num, option_idx in answers.items():
-        if option_idx is not None:
+        # Build structured object payload matching Postgres schema intentions
+        detailed_answers = {}
+        for q_num, option_idx in answers.items():
             detailed_answers[str(q_num)] = {
                 "index": option_idx,
-                "text": QUESTIONS[int(q_num)]["options"][option_idx]
+                "text": QUESTIONS[q_num]["options"][option_idx]
             }
-        else:
-            detailed_answers[str(q_num)] = None
 
-    record = save_assessment(user_id, detailed_answers, result)
+        record = save_assessment(user_id, detailed_answers, result)
+        st.success("Assessment saved successfully to system storage!")
 
-    st.success("Assessment saved successfully!")
+        st.write("## Results Summary")
+        st.info(f"**Score:** {result.score} | **Risk Status:** {result.risk_tier}")
+        st.write(result.message)
 
-    st.write("## Results")
-    st.write(f"Score: {result.score}")
-    st.write(f"Risk Tier: {result.risk_tier}")
+        if result.q10_override:
+            st.error("⚠️ **CRITICAL FLAG:** Immediate clinical attention required.")
 
-    if result.q10_override:
-        st.error("Q10: Immediate clinical attention required")
+        with st.expander("View Saved Record Payload"):
+            st.json(record)
 
-    st.write("## Stored Record")
-    st.json(record)
+    except Exception as e:
+        st.error(f"An internal error occurred during calculation: {e}")
